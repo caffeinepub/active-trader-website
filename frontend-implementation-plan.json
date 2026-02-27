@@ -1,0 +1,201 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Professional Active Trader Website - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create visually striking hero section with headline, subheading, CTAs, and animated financial background",
+      "acceptanceCriteria": [
+        "Hero section is the first visible section on load",
+        "Contains headline, subheading, and two CTA buttons",
+        "Background has a finance/trading visual motif",
+        "Fully responsive on mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create hero section component with bold headline 'Trade Smarter. Move Faster.', value proposition subheading, 'Get Started' and 'Learn More' CTA buttons. Use the generated hero background image frontend/public/assets/generated/hero-bg.dim_1920x1080.png as background with animated/subtle overlay effects evoking financial markets. Ensure full responsive layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HeroSection as the first section in the main app layout. Ensure it appears at the top of the page on initial load."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build Features & Services section with 6 key active trader offerings in responsive grid",
+      "acceptanceCriteria": [
+        "At least 6 service cards are displayed",
+        "Each card has an icon, title, and description",
+        "Grid is responsive (1 column on mobile, 2–3 on desktop)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FeaturesSection.tsx",
+          "operation": "create",
+          "description": "Create features section component with 6 feature cards (Real-Time Market Analysis, Advanced Charting Tools, Portfolio Tracking, Risk Management, Algorithmic Strategies, Expert Signals). Each card includes an icon, title, and 1-2 sentence description. Use responsive grid layout (1 column mobile, 2-3 columns desktop)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render FeaturesSection after HeroSection in the main app layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add Why Choose Us section with animated statistics counters",
+      "acceptanceCriteria": [
+        "At least 4 stat items are shown",
+        "Numbers are visually prominent",
+        "Section renders correctly on all screen sizes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/StatsSection.tsx",
+          "operation": "create",
+          "description": "Create statistics section with 4 prominent stat items: '10,000+ Traders', '$500M+ Volume Traded', '98% Uptime', '5-Star Support'. Display in bold, high-contrast row/grid layout. Add animated counter effects. Ensure responsive layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render StatsSection after FeaturesSection in the main app layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Include Testimonials section with 3 client testimonials in card layout",
+      "acceptanceCriteria": [
+        "3 testimonial cards are visible",
+        "Each card shows name, title, quote, and star rating",
+        "Layout is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TestimonialsSection.tsx",
+          "operation": "create",
+          "description": "Create testimonials section with 3 fictional client testimonial cards. Each card displays name, role/title, avatar placeholder, testimonial quote, and star rating. Use horizontal card-based layout that is responsive."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render TestimonialsSection after StatsSection in the main app layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add Pricing Plans section with three tiers highlighting Pro plan",
+      "acceptanceCriteria": [
+        "Three pricing cards are displayed",
+        "Pro plan is visually highlighted/elevated",
+        "Each card lists features and has a CTA button",
+        "Responsive on all screen sizes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PricingSection.tsx",
+          "operation": "create",
+          "description": "Create pricing section with three tier cards (Basic, Pro, Elite). Each card shows monthly price, feature list with checkmarks, and CTA button. Visually highlight/elevate the Pro plan as recommended. Ensure responsive layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render PricingSection after TestimonialsSection in the main app layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Build Contact/CTA section with form and social media links",
+      "acceptanceCriteria": [
+        "CTA headline is displayed prominently",
+        "Form has Name, Email, and Message fields with a submit button",
+        "Social media icons are present and visible",
+        "Section is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create contact section with bold CTA headline, contact form (Name, Email, Message fields with submit button), and social media icon links (Twitter/X, LinkedIn, Telegram). Ensure responsive layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ContactSection after PricingSection in the main app layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create sticky navigation bar with logo, section links, and Sign Up CTA",
+      "acceptanceCriteria": [
+        "Navbar is sticky and visible at all scroll positions",
+        "All section anchor links work correctly",
+        "Hamburger menu appears on mobile",
+        "Sign Up button is visible on desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "create",
+          "description": "Create sticky top navigation bar with brand logo (using generated logo image frontend/public/assets/generated/logo-icon.dim_256x256.png) and 'ActiveTrader Pro' text, navigation links to page sections (Home, Features, Stats, Pricing, Contact), and prominent 'Sign Up' CTA button. Implement hamburger menu for mobile. Ensure navbar remains sticky at all scroll positions."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Navbar at the top of the app, before all other sections. Ensure it remains sticky and visible throughout scroll."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Apply professional dark-themed financial design system consistently",
+      "acceptanceCriteria": [
+        "Dark background is used throughout all sections",
+        "Green and gold accents are applied to CTAs, highlights, and icons",
+        "Typography is clean and readable",
+        "Visual style is consistent across all sections"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global dark-themed financial design system: deep navy/charcoal backgrounds (#0A0E1A, #0F1629), electric green (#00D26A) and gold (#FFB700) accent colors, crisp white typography. Import and configure clean sans-serif font (Inter or similar). Add base styles for consistent application across all sections."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind configuration with custom color palette: primary backgrounds (#0A0E1A, #0F1629), accent colors electric green (#00D26A) and gold (#FFB700). Configure font family for Inter or similar sans-serif. Add utility classes for glowing card borders and consistent theming."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add footer with brand info, navigation, and copyright",
+      "acceptanceCriteria": [
+        "Footer displays brand name and tagline",
+        "Quick links are present and functional",
+        "Copyright notice is visible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create footer component with brand name 'ActiveTrader Pro', short tagline, quick navigation links to main sections, and copyright notice. Ensure responsive layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Footer as the last section at the bottom of the main app layout, after ContactSection."
+        }
+      ]
+    }
+  ]
+}

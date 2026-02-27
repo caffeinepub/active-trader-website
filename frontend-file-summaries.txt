@@ -1,0 +1,14 @@
+{
+  "frontend/src/index.css": "Global styles with dark financial design system using OKLCH color tokens, Inter/Space Grotesk fonts, custom utility classes for glows, gradients, grid backgrounds, and keyframe animations.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom brand colors (green, gold, navy), Space Grotesk/Inter font families, custom shadows, and ticker animation keyframe.",
+  "frontend/src/App.tsx": "Root app component that composes all page sections in order: Navbar, HeroSection, TickerBar, FeaturesSection, StatsSection, TestimonialsSection, PricingSection, ContactSection, and Footer.",
+  "frontend/src/components/Navbar.tsx": "Sticky top navigation bar with logo, section anchor links, Sign Up CTA, and a responsive hamburger menu for mobile with scroll-aware background blur.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with hero background image, animated floating orbs, SVG chart lines, badge, bold headline, subheading, dual CTAs, trust indicators, and scroll indicator.",
+  "frontend/src/components/TickerBar.tsx": "Animated scrolling ticker bar displaying live-style market prices and percentage changes for major assets using CSS animation.",
+  "frontend/src/components/FeaturesSection.tsx": "Six-card responsive features grid showcasing platform capabilities with alternating green/gold icon accents, hover effects, and animated underline transitions.",
+  "frontend/src/components/StatsSection.tsx": "Statistics section with four animated count-up cards (traders, volume, uptime, rating) triggered by IntersectionObserver when scrolled into view.",
+  "frontend/src/components/TestimonialsSection.tsx": "Three testimonial cards with quotes, star ratings, stat badges, and author avatars; center card is featured/elevated with gold styling.",
+  "frontend/src/components/PricingSection.tsx": "Three-tier pricing section (Basic/Pro/Elite) with feature checklists, highlighted Pro plan with green glow, and CTA buttons linking to contact section.",
+  "frontend/src/components/ContactSection.tsx": "Two-column contact section with brand CTA copy, social links, and a functional contact form with name/email/message fields, loading state, and success confirmation.",
+  "frontend/src/components/Footer.tsx": "Full footer with brand logo, tagline, four link columns (Platform/Resources/Company/Legal), social icons, copyright notice, and caffeine.ai attribution with UTM tracking."
+}

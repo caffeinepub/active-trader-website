@@ -1,0 +1,168 @@
+{
+  "kind": "build_request",
+  "title": "Professional Active Trader Website",
+  "projectName": "ActiveTrader Pro",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a visually striking hero section with a bold headline (e.g., 'Trade Smarter. Move Faster.'), a short subheading describing the active trader value proposition, and two CTA buttons ('Get Started' and 'Learn More'). Include animated or subtle background elements evoking financial markets (e.g., abstract chart lines or candlestick motifs).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "give me a proper proffessional website code for active tarder"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section is the first visible section on load",
+        "Contains headline, subheading, and two CTA buttons",
+        "Background has a finance/trading visual motif",
+        "Fully responsive on mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build a 'Features & Services' section showcasing at least 6 key offerings relevant to active traders (e.g., Real-Time Market Analysis, Advanced Charting Tools, Portfolio Tracking, Risk Management, Algorithmic Strategies, Expert Signals). Each item should have an icon, a short title, and a 1–2 sentence description, laid out in a responsive grid.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 6 service cards are displayed",
+        "Each card has an icon, title, and description",
+        "Grid is responsive (1 column on mobile, 2–3 on desktop)"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a 'Why Choose Us' / Statistics section with animated counters or prominent numbers highlighting performance stats (e.g., '10,000+ Traders', '$500M+ Volume Traded', '98% Uptime', '5-Star Support'). These should be displayed in a bold, high-contrast row/grid.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 4 stat items are shown",
+        "Numbers are visually prominent",
+        "Section renders correctly on all screen sizes"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Include a 'Testimonials' section with 3 fictional client testimonials featuring name, role/title, avatar placeholder, and a star rating. Display them in a card-based horizontal layout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "3 testimonial cards are visible",
+        "Each card shows name, title, quote, and star rating",
+        "Layout is responsive"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a 'Pricing / Plans' section with three tiers (Basic, Pro, Elite). Each tier should list included features with checkmarks, a monthly price, and a CTA button. Highlight the 'Pro' plan as the recommended option.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three pricing cards are displayed",
+        "Pro plan is visually highlighted/elevated",
+        "Each card lists features and has a CTA button",
+        "Responsive on all screen sizes"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Build a 'Contact / CTA' section at the bottom of the page with a bold call-to-action headline, a simple contact form (Name, Email, Message fields) and a submit button, plus social media icon links (Twitter/X, LinkedIn, Telegram).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "CTA headline is displayed prominently",
+        "Form has Name, Email, and Message fields with a submit button",
+        "Social media icons are present and visible",
+        "Section is responsive"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create a sticky top navigation bar with the brand logo/name ('ActiveTrader Pro'), navigation links to each page section (Home, Features, Stats, Pricing, Contact), and a prominent 'Sign Up' CTA button. The navbar should collapse into a hamburger menu on mobile.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navbar is sticky and visible at all scroll positions",
+        "All section anchor links work correctly",
+        "Hamburger menu appears on mobile",
+        "Sign Up button is visible on desktop"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Apply a professional dark-themed financial design system: deep navy/charcoal backgrounds (#0A0E1A, #0F1629), electric green (#00D26A) and gold (#FFB700) as accent colors, crisp white typography, and subtle glowing card borders. Use a clean sans-serif font pairing (e.g., Inter or similar). Enforce this theme consistently across all sections.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dark background is used throughout all sections",
+        "Green and gold accents are applied to CTAs, highlights, and icons",
+        "Typography is clean and readable",
+        "Visual style is consistent across all sections"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add a footer with the brand name, a short tagline, quick navigation links, and a copyright notice.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays brand name and tagline",
+        "Quick links are present and functional",
+        "Copyright notice is visible"
+      ]
+    }
+  ],
+  "constraints": [
+    "All content is frontend-only; no backend persistence is needed for this landing page",
+    "Do not edit any files under frontend/src/hooks/ or frontend/src/components/ui"
+  ],
+  "nonGoals": [
+    "User authentication or account creation",
+    "Real-time market data feeds or live trading integrations",
+    "Payment processing",
+    "Backend API or database storage"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract dark financial trading hero background with glowing candlestick chart lines and subtle grid overlay, electric green and gold tones on deep navy (hero-bg.dim_1920x1080.png)",
+      "Minimalist trading logo mark — stylized upward arrow combined with a chart line, in electric green on transparent background (logo-icon.dim_256x256.png)"
+    ],
+    "edits": []
+  }
+}

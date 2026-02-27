@@ -1,0 +1,41 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-27T06:18:52.080Z",
+  "summary": "The diff implements a comprehensive professional active trader landing page with all 9 required sections. All major requirements (REQ-1 through REQ-9) appear to be implemented with appropriate components. No significant missing requirements were found. One notable addition not requested is the TickerBar component showing a scrolling market ticker, which is a hallucinated feature.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Animated scrolling ticker bar (TickerBar component) displaying live-style market prices and percentage changes for BTC/USD, ETH/USD, S&P 500, NASDAQ, GOLD, EUR/USD, AAPL, TSLA, OIL/WTI, GBP/USD",
+      "reason": "No requirement in the BuildRequest asks for a market ticker/price bar. The non-goals explicitly exclude real-time market data feeds, and no static ticker bar was requested either.",
+      "evidence": [
+        "frontend/src/components/TickerBar.tsx",
+        "frontend/src/App.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.88,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/ContactSection.tsx",
+    "frontend/src/components/FeaturesSection.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/Navbar.tsx",
+    "frontend/src/components/PricingSection.tsx",
+    "frontend/src/components/StatsSection.tsx",
+    "frontend/src/components/TestimonialsSection.tsx",
+    "frontend/src/components/TickerBar.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

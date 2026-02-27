@@ -1,0 +1,176 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-visually-striking-hero-section-with-a-bold-headline-e-g-trade-smarter-move-faster-a-short-subheading-describing-the-active-trader-value-proposition-and-two-cta-buttons-get-started-and-learn-more-include-animated-or-subtle-background-elements-evoking-financial-markets-e-g-abstract-chart-lines-or-candlestick-motifs",
+      "featureTitle": "Create a visually striking hero section with a bold headline (e.g., 'Trade Smarter. Move Faster.'), a short subheading describing the active trader value proposition, and two CTA buttons ('Get Started' and 'Learn More'). Include animated or subtle background elements evoking financial markets (e.g., abstract chart lines or candlestick motifs).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-features-services-section-showcasing-at-least-6-key-offerings-relevant-to-active-traders-e-g-real-time-market-analysis-advanced-charting-tools-portfolio-tracking-risk-management-algorithmic-strategies-expert-signals-each-item-should-have-an-icon-a-short-title-and-a-1-2-sentence-description-laid-out-in-a-responsive-grid",
+      "featureTitle": "Build a 'Features & Services' section showcasing at least 6 key offerings relevant to active traders (e.g., Real-Time Market Analysis, Advanced Charting Tools, Portfolio Tracking, Risk Management, Algorithmic Strategies, Expert Signals). Each item should have an icon, a short title, and a 1–2 sentence description, laid out in a responsive grid.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/FeaturesSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-why-choose-us-statistics-section-with-animated-counters-or-prominent-numbers-highlighting-performance-stats-e-g-10-000-traders-500m-volume-traded-98-uptime-5-star-support-these-should-be-displayed-in-a-bold-high-contrast-row-grid",
+      "featureTitle": "Add a 'Why Choose Us' / Statistics section with animated counters or prominent numbers highlighting performance stats (e.g., '10,000+ Traders', '$500M+ Volume Traded', '98% Uptime', '5-Star Support'). These should be displayed in a bold, high-contrast row/grid.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/StatsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-include-a-testimonials-section-with-3-fictional-client-testimonials-featuring-name-role-title-avatar-placeholder-and-a-star-rating-display-them-in-a-card-based-horizontal-layout",
+      "featureTitle": "Include a 'Testimonials' section with 3 fictional client testimonials featuring name, role/title, avatar placeholder, and a star rating. Display them in a card-based horizontal layout.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/TestimonialsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-pricing-plans-section-with-three-tiers-basic-pro-elite-each-tier-should-list-included-features-with-checkmarks-a-monthly-price-and-a-cta-button-highlight-the-pro-plan-as-the-recommended-option",
+      "featureTitle": "Add a 'Pricing / Plans' section with three tiers (Basic, Pro, Elite). Each tier should list included features with checkmarks, a monthly price, and a CTA button. Highlight the 'Pro' plan as the recommended option.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/PricingSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-contact-cta-section-at-the-bottom-of-the-page-with-a-bold-call-to-action-headline-a-simple-contact-form-name-email-message-fields-and-a-submit-button-plus-social-media-icon-links-twitter-x-linkedin-telegram",
+      "featureTitle": "Build a 'Contact / CTA' section at the bottom of the page with a bold call-to-action headline, a simple contact form (Name, Email, Message fields) and a submit button, plus social media icon links (Twitter/X, LinkedIn, Telegram).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ContactSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-sticky-top-navigation-bar-with-the-brand-logo-name-activetrader-pro-navigation-links-to-each-page-section-home-features-stats-pricing-contact-and-a-prominent-sign-up-cta-button-the-navbar-should-collapse-into-a-hamburger-menu-on-mobile",
+      "featureTitle": "Create a sticky top navigation bar with the brand logo/name ('ActiveTrader Pro'), navigation links to each page section (Home, Features, Stats, Pricing, Contact), and a prominent 'Sign Up' CTA button. The navbar should collapse into a hamburger menu on mobile.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navbar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-professional-dark-themed-financial-design-system-deep-navy-charcoal-backgrounds-0a0e1a-0f1629-electric-green-00d26a-and-gold-ffb700-as-accent-colors-crisp-white-typography-and-subtle-glowing-card-borders-use-a-clean-sans-serif-font-pairing-e-g-inter-or-similar-enforce-this-theme-consistently-across-all-sections",
+      "featureTitle": "Apply a professional dark-themed financial design system: deep navy/charcoal backgrounds (#0A0E1A, #0F1629), electric green (#00D26A) and gold (#FFB700) as accent colors, crisp white typography, and subtle glowing card borders. Use a clean sans-serif font pairing (e.g., Inter or similar). Enforce this theme consistently across all sections.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-footer-with-the-brand-name-a-short-tagline-quick-navigation-links-and-a-copyright-notice",
+      "featureTitle": "Add a footer with the brand name, a short tagline, quick navigation links, and a copyright notice.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
